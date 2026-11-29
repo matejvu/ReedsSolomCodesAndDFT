@@ -55,8 +55,8 @@ int gaussian_elimination(ff_elem** A, ff_elem* b, ff_elem* x, uint64_t n, uint32
 
 
 int gaussian_elimination_general(ff_elem **A, ff_elem *b, ff_elem *x, uint64_t rows, uint64_t cols, uint32_t p){
-    uint64_t *pivot_col=malloc(rows * sizeof(u_int64_t));
-    u_int64_t r = 0;
+    uint64_t *pivot_col=malloc(rows * sizeof(uint64_t));
+    uint64_t r = 0;
     for (uint64_t c= 0 ; c<cols && r< rows; c++){
         
         uint64_t piv = r;

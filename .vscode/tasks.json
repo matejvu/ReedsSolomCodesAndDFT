@@ -10,12 +10,16 @@
                 "-Wall",
                 "-I",
                 "h",
-                "src\\main.c",
+                // "src\\main.c",
                 "src\\utils.c",
                 "src\\finite_field_arithmetic.c",
+                "src\\qr_decomposition.c",
+                "src\\fft.c",
+                "src\\welch_berlekamp.c",
+                "src\\benchmark.c",
                 "src\\encoding.c",
                 "-o",
-                "main.exe"
+                "executable.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
